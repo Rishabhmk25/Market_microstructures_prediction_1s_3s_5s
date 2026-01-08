@@ -10,7 +10,7 @@ The project utilizes high-resolution tick data from Binance:
 *   **Source:** Binance Public Data
 *   **Asset:** BTCUSDT
 *   **Date:** 2025-12-18
-*   **Files:**
+*   **Files:** Both of the below given files are downloaded from https://data.binance.vision/?prefix=data/spot/daily/
     *   `BTCUSDT-trades-2025-12-18.csv`: Tick-level trade data (Price, Qty, Timestamp, Maker/Taker).
     *   `BTCUSDT-1s-2025-12-18.csv`: 1-second OHLCV klines (used for validation).
 
